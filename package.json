@@ -1,0 +1,14 @@
+{
+  "name": "manglish",
+  "version": "0.1.0",
+  "description": "Convert Manglish (Malayalam typed in English letters) to Malayalam script. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "manglish": "./bin/cli.js" },
+  "files": ["src", "bin"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["malayalam", "manglish", "transliteration", "kerala", "indic", "unicode"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
